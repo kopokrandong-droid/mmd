@@ -712,32 +712,58 @@ styleSheet.textContent = `
     }
 }`;
 document.body.appendChild(styleSheet);
-            } else if (id <= 10){
-
-const styleSheet = document.createElement("style");
-
-styleSheet.textContent = `
-.poster {
-    aspect-ratio: 9/12;
-    .kotakan {
-        .wadah {
-            grid-template-columns: repeat(2, 1fr);
-            gap: .4rem .3rem;
-            .foto2 {
-                height: 4.5rem;
-                img {
-                    object-position: left center;
-                }
-                .text {
-                    font-size:1.2rem;
-                }
             }
-        }
-    }
-}
-`;
+            else if (id <= 8){
+                
+                const styleSheet = document.createElement("style");
+                styleSheet.textContent = `
+                .poster {
+                    .kotakan {
+                        .wadah {
+                            grid-template-columns: repeat(2, 1fr);
+                            gap: .4rem .3rem;
+                            .foto2 {
+                                height: 4.5rem;
+                                img {
+                                    object-position: left center;
+                                }
+                                .text {
+                                    font-size:1.2rem;
+                                }
+                            }
+                        }
+                    }
+                }
+                `;
 
-document.body.appendChild(styleSheet);
+                document.body.appendChild(styleSheet);
+            }
+             else if (id <= 10){
+
+        const styleSheet = document.createElement("style");
+
+                styleSheet.textContent = `
+                .poster {
+                    aspect-ratio: 9/12;
+                    .kotakan {
+                        .wadah {
+                            grid-template-columns: repeat(2, 1fr);
+                            gap: .4rem .3rem;
+                            .foto2 {
+                                height: 4.5rem;
+                                img {
+                                    object-position: left center;
+                                }
+                                .text {
+                                    font-size:1.2rem;
+                                }
+                            }
+                        }
+                    }
+                }
+                `;
+
+                document.body.appendChild(styleSheet);
             }
             editTemplate();
         }
